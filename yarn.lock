@@ -7015,8 +7015,8 @@ __metadata:
   linkType: hard
 
 "@metamask/phishing-warning@npm:^5.0.1":
-  version: 5.0.1
-  resolution: "@metamask/phishing-warning@npm:5.0.1"
+  version: 5.1.0
+  resolution: "@metamask/phishing-warning@npm:5.1.0"
   dependencies:
     "@metamask/design-tokens": "npm:^7.1.0"
     "@metamask/object-multiplex": "npm:^2.0.0"
@@ -7025,7 +7025,7 @@ __metadata:
     punycode: "npm:^2.3.1"
     readable-stream: "npm:^3.6.2"
     ses: "npm:^1.1.0"
-  checksum: 10/fdcb5c7398b68adbcd15876c39516c7cf93b810d08e85dc60ee459dab7ee83a41d4248a2332c772a562dc3652f34eed0eb1af982ad486f81a70089e1ec520e31
+  checksum: 10/64c01a4a9ec1b6604f8ea532673b0f71d2884c543fc6daad2b3d5395599373f90a4dd220195da7b58f1b98202b546b6f8f7e67091e1543237f04589c933bb840
   languageName: node
   linkType: hard
 
